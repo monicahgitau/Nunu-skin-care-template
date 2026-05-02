@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NUNU Rutina Personalizada</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="brand">nunu</div><div class="meta">nunu rutina · personalizada</div></div></header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-box">
+      <div class="hero-c">
+        <div class="pill">NUNU rutina · personalizada</div>
+        <h1>Tu rutina <br><em>personalizada</em></h1>
+        <p>Un sistema de cuidado diseñado para sentirse exclusivo, claro y profundamente alineado con las necesidades reales de tu piel.</p>
+        <div class="actions">
+          <a href="#perfil" class="btn btn--olive">Ver diagnóstico</a>
+          <a href="#manana" class="btn btn--glass">Rutina AM</a>
+          <a href="#noche" class="btn btn--glass">Rutina PM</a>
+          <a href="#semanales" class="btn btn--glass">Semanales</a>
+          <a href="#esperar" class="btn btn--glass">Qué esperar</a>
+        </div>
+        <div class="hero-grid">
+          <div class="chip"><span>Cliente</span><strong>{{client_name}}</strong></div>
+          <div class="chip"><span>Edición</span><strong>{{fecha_documento}}</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap how-grid">
+    <article class="card pad how-left">
+      <div class="label">Guía de uso</div>
+      <h2 class="title">Cómo usar <br>tu rutina NUNU</h2>
+      <p class="intro">Sigue el orden propuesto y mantén la constancia. Cada bloque está pensado para que la información sea clara y elegante, sin perder el contenido original de tu reporte.</p>
+      <div class="mini">
+        <div class="tile"><strong>Rutina de mañana</strong><p>Sigue los pasos en orden cada mañana. Cada producto está seleccionado para proteger, hidratar y preparar tu piel para el día.</p></div>
+        <div class="tile"><strong>Rutina de noche</strong><p>La rutina nocturna se centra en la reparación de la piel y en los tratamientos activos. Sigue el orden indicado para maximizar resultados.</p></div>
+      </div>
+    </article>
+    <aside class="card how-right">
+      <div class="how-item"><span>01</span><h3>Introduce activos lentamente</h3><p>Si tu rutina incluye retinoides o exfoliantes, comienza gradualmente — 2 veces por semana — para permitir que tu piel se adapte sin irritación.</p></div>
+      <div class="how-item"><span>02</span><h3>La constancia importa</h3><p>Los resultados visibles toman entre 4 y 8 semanas. La constancia diaria siempre supera la perfección esporádica.</p></div>
+      <div class="how-item"><span>03</span><h3>Protege la barrera</h3><p>Respeta el orden de aplicación y observa cómo responde tu piel antes de introducir cambios o aumentar la frecuencia.</p></div>
+      <div class="how-item"><span>04</span><h3>Consulta la estructura</h3><p>Usa las secciones de mañana, noche, semanales y qué esperar como guía principal para seguir tu rutina sin confusión.</p></div>
+    </aside>
+  </div>
+</section>
+
+<section id="perfil" class="section">
+  <div class="wrap">
+    <div class="label">Tu diagnóstico</div>
+    <h2 class="title">Perfil <br>de tu piel</h2>
+    <p class="intro">Esta rutina ha sido generada específicamente según tu tipo de piel, tu nivel de experiencia y tus objetivos particulares.</p>
+    <div class="profile">
+      <div class="profile-img">
+        <div class="avatar"><img src="assets/image-2.png" alt="Perfil"></div>
+        <div class="caption">
+          <small>Consulta personalizada</small>
+          <h3>Ritual con intención</h3>
+          <p>Una imagen serena y cercana para acompañar el diagnóstico y darle una sensación más humana al reporte.</p>
+        </div>
+      </div>
+      <div class="card profile-panel">
+        <div class="label">Perfil de cliente</div>
+        <h3 class="title" style="font-size:clamp(2rem,4vw,3.2rem)">Tu piel, <br>bien definida</h3>
+        <div class="diag">
+          <article class="d"><small>Tipo de piel</small><h4>{{skin_type}}</h4><p>{{desc_skin_type}}</p></article>
+          <article class="d"><small>Estado de la barrera</small><h4>{{barrier_condition}}</h4><p>{{desc_barrier_condition}}</p></article>
+          <article class="d"><small>Nivel de experiencia</small><h4>{{experience_level}}</h4><p>{{desc_experience_level}}</p></article>
+          <article class="d"><small>Objetivo principal</small><h4>{{main_goal}}</h4><p>{{desc_goal}}</p></article>
+        </div>
+        <div class="note"><strong>Nota de consultoría</strong>Esta rutina ha sido estructurada para reflejar tus necesidades actuales con claridad, mejor respiración visual y una presentación más refinada.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="manana" class="section">
+  <div class="wrap">
+    <div class="label">Mañana · paso a paso</div>
+    <h2 class="title">Rutina <br>de mañana</h2>
+    <p class="intro">Esta rutina está pensada para proteger tu piel durante el día, mantener la hidratación y reforzar la barrera cutánea.</p>
+    <article class="card routine-card">
+      <div class="step">
+        <div class="num">1</div>
+        <div class="simg"><img src="{IMG_MORNING_CLEANSER}" alt="Limpiador de mañana"></div>
+        <div class="sbody"><p class="type">Limpiador</p><h4>{MORNING_CLEANSER}</h4><p>{DESC_MORNING_CLEANSER}</p><a class="pbtn" href="{LINK_MORNING_CLEANSER}" target="_blank">Comprar ahora</a></div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div class="simg"><img src="{IMG_MORNING_TONER}" alt="Tónico de mañana"></div>
+        <div class="sbody"><p class="type">Tónico</p><h4>{MORNING_TONER}</h4><p>{DESC_MORNING_TONER}</p><a class="pbtn" href="{LINK_MORNING_TONER}" target="_blank">Descubrir producto</a></div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div class="simg"><img src="{IMG_MORNING_SERUM}" alt="Suero de mañana"></div>
+        <div class="sbody"><p class="type">Suero / tratamiento</p><h4>{MORNING_SERUM}</h4><p>{DESC_MORNING_SERUM}</p><a class="pbtn" href="{LINK_MORNING_SERUM}" target="_blank">Obtener tratamiento</a></div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div class="simg"><img src="{IMG_MORNING_MOISTURIZER}" alt="Hidratante de mañana"></div>
+        <div class="sbody"><p class="type">Hidratante</p><h4>{MORNING_MOISTURIZER}</h4><p>{DESC_MORNING_MOISTURIZER}</p><a class="pbtn" href="{LINK_MORNING_MOISTURIZER}" target="_blank">Comprar ahora</a></div>
+      </div>
+      <div class="step">
+        <div class="num">5</div>
+        <div class="simg"><img src="{IMG_SUNSCREEN}" alt="Protector solar"></div>
+        <div class="sbody"><p class="type">Protector solar</p><h4>{SUNSCREEN}</h4><p>{DESC_SUNSCREEN}</p><a class="pbtn" href="{LINK_SUNSCREEN}" target="_blank">Comprar ahora</a></div>
+      </div>
+      <div class="rnote">Sigue los pasos en orden cada mañana. Cada producto está seleccionado para proteger, hidratar y preparar tu piel para el día.</div>
+    </article>
+  </div>
+</section>
+
+<section id="noche" class="section">
+  <div class="wrap">
+    <div class="label">Noche · paso a paso</div>
+    <h2 class="title">Rutina <br>de noche</h2>
+    <p class="intro">Durante la noche la piel entra en su fase de reparación. Esta rutina ayuda a regenerar, hidratar y mejorar la calidad de la piel progresivamente.</p>
+    <article class="card routine-card">
+      <div class="step">
+        <div class="num">1</div>
+        <div class="simg"><img src="{IMG_OIL_CLEANSER}" alt="Limpiador aceite"></div>
+        <div class="sbody"><p class="type">Limpiador a base de aceite</p><h4>{OIL_CLEANSER}</h4><p>{DESC_OIL_CLEANSER}</p><a class="pbtn" href="{LINK_OIL_CLEANSER}" target="_blank">Comprar ahora</a></div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div class="simg"><img src="{IMG_WATER_CLEANSER}" alt="Limpiador agua"></div>
+        <div class="sbody"><p class="type">Limpiador a base de agua</p><h4>{WATER_CLEANSER}</h4><p>{DESC_WATER_CLEANSER}</p><a class="pbtn" href="{LINK_WATER_CLEANSER}" target="_blank">Comprar ahora</a></div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div class="simg"><img src="{IMG_NIGHT_TONER}" alt="Tónico noche"></div>
+        <div class="sbody"><p class="type">Tónico</p><h4>{NIGHT_TONER}</h4><p>{DESC_NIGHT_TONER}</p><a class="pbtn" href="{LINK_NIGHT_TONER}" target="_blank">Descubrir producto</a></div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div class="simg"><img src="{IMG_NIGHT_TREATMENT}" alt="Tratamiento noche"></div>
+        <div class="sbody"><p class="type">Tratamiento</p><h4>{NIGHT_TREATMENT}</h4><p>{DESC_NIGHT_TREATMENT}</p><a class="pbtn" href="{LINK_NIGHT_TREATMENT}" target="_blank">Obtener tratamiento</a></div>
+      </div>
+      <div class="step">
+        <div class="num">5</div>
+        <div class="simg"><img src="{IMG_NIGHT_MOISTURIZER}" alt="Hidratante noche"></div>
+        <div class="sbody"><p class="type">Hidratante</p><h4>{NIGHT_MOISTURIZER}</h4><p>{DESC_NIGHT_MOISTURIZER}</p><a class="pbtn" href="{LINK_NIGHT_MOISTURIZER}" target="_blank">Comprar ahora</a></div>
+      </div>
+      <div class="rnote">La rutina nocturna se centra en la reparación de la piel y en los tratamientos activos. Sigue el orden indicado para maximizar resultados.</div>
+    </article>
+  </div>
+</section>
+
+<section id="semanales" class="section">
+  <div class="wrap">
+    <div class="label">Tratamientos · estructura semanal</div>
+    <h2 class="title">Estructura <br>semanal</h2>
+
+    <div class="treatment-heading">Tratamientos semanales</div>
+    <div class="weekly-grid">
+      <article class="weekly-card">
+        <div class="num">1</div>
+        <div class="simg"><img src="{IMG_EXFOLIANT}" alt="Exfoliante"></div>
+        <div class="sbody"><p class="type">Tratamiento semanal</p><h4>{EXFOLIANT}</h4><p>{DESC_EXFOLIANT}</p><a class="pbtn" href="{LINK_EXFOLIANT}" target="_blank">Comprar ahora</a></div>
+      </article>
+      <article class="weekly-card">
+        <div class="num">2</div>
+        <div class="simg"><img src="{IMG_RETINOID}" alt="Retinoide"></div>
+        <div class="sbody"><p class="type">Tratamiento semanal</p><h4>{RETINOID}</h4><p>{DESC_RETINOID}</p><a class="pbtn" href="{LINK_RETINOID}" target="_blank">Descubrir producto</a></div>
+      </article>
+      <article class="weekly-card">
+        <div class="num">3</div>
+        <div class="simg"><img src="{IMG_MASK}" alt="Mascarilla"></div>
+        <div class="sbody"><p class="type">Tratamiento semanal</p><h4>{MASK}</h4><p>{DESC_MASK}</p><a class="pbtn" href="{LINK_MASK}" target="_blank">Obtener tratamiento</a></div>
+      </article>
+    </div>
+    <div class="weekly-note">Consulta las instrucciones para introducir cada activo según tu tipo de piel. Descansa 1–2 días entre el uso de activos fuertes.</div>
+
+    <div class="weekly-explain">
+      <article class="explain-card">
+        <h3>Plan semanal</h3>
+        <p>{{weekly_structure}}</p>
+      </article>
+      <article class="explain-card">
+        <h3>Por qué funciona esta rutina</h3>
+        <p>{{why_this_routine_works}}</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="esperar" class="section">
+  <div class="wrap">
+    <article class="card expect">
+      <div class="label">Resultados · línea de tiempo</div>
+      <h2 class="title">Qué esperar</h2>
+      <div class="expect-grid">
+        <div class="expect-step"><div class="dot">1</div><h4>Semana 1 – 2</h4><p>{{semana_1_2}}</p></div>
+        <div class="expect-step"><div class="dot">2</div><h4>Semana 3 – 4</h4><p>{{semana_3_4}}</p></div>
+        <div class="expect-step"><div class="dot">3</div><h4>Semana 6 – 8</h4><p>{{semana_6_8}}</p></div>
+      </div>
+      <div class="quote"><p>“La constancia es la clave para lograr resultados duraderos. Si experimentas irritación persistente, suspende el producto y consulta con un profesional.”</p></div>
+    </article>
+  </div>
+</section>
+
+<section id="filosofia" class="section">
+  <div class="wrap">
+    <div class="label">Método NUNU</div>
+    <h2 class="title">Filosofía <br>NUNU</h2>
+    <div class="philo">
+      <article class="card ph"><h3>Belleza natural y saludable</h3><p>Nos enfocamos en resaltar la belleza natural, fortaleciendo y nutriendo la piel en vez de ocultar o enmascarar sus características únicas.</p></article>
+      <article class="card ph"><h3>Productos efectivos y delicados</h3><p>Seleccionamos fórmulas suaves pero eficaces, con ingredientes seguros, diseñados para respetar y nutrir la piel sin causar irritación.</p></article>
+      <article class="card ph"><h3>Consistencia y bienestar</h3><p>Promovemos el cuidado diario adaptado al estado de tu piel, sostenido en el tiempo, para lograr resultados visibles y duraderos.</p></article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap fbar"><span>nunu rutina</span><span>personalizada</span></div>
+</footer>
+</body>
+</html>
